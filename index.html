@@ -1,42 +1,104 @@
-<div class="container">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group 1 Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <h1 class="title">Our Portfolio</h1>
-    <p class="subtitle">Group 1</p>
-    <div class="portfolio-grid">
-        <div class="portfolio-card">
-            <img src="Pictures/Gab.jpg" alt="Gabriel Velasquez" class="portfolio-image">
-            <div class="portfolio-info">
-                <p class="project-title">Gabriel Velasquez</p>
-                <p class="project-category">Leader</p>
-                <p class="project-description">I am 18 years old, from Amadeo, Cavite, and like anime and volleyball</p>
-            </div>
-        </div>
+</head>
+<body>
 
-        <!-- Need gawin add kayu ng image in the src attribute and description -->
+    <div class="container">
+        <h1 class="title">Our Portfolio</h1>
+        <p class="subtitle">Meet the members of Group Something</p>
 
-        <div class="portfolio-card">
-            <img src="Pictures/Dave.jpeg" alt="John Dave Bernandino" class="portfolio-image">
-            <div class="portfolio-info">
-                <p class="project-title">John Dave Bernandino</p>
-                <p class="project-description">Dito nyo i lalagay yung </p>
-            </div>
-        </div>
+        <div class="main-layout">
+            <aside class="portfolio-nav">
+                <!-- Nav Card 1 -->
+                <div class="nav-card active" data-target="card-gabriel">
+                    <img src="Pictures/Gab.jpg" alt="Gabriel Velasquez" class="nav-image">
+                    <div class="nav-info">
+                        <p class="nav-title">Gabriel Velasquez</p>
+                        <p class="nav-category">Team Leader</p>
+                    </div>
+                </div>
 
-        <div class="portfolio-card">
-            <img src="" alt="Rheiven Irah Abarquez" class="portfolio-image">
-            <div class="portfolio-info">
-                <p class="project-title">Rheiven Irah Abarquez</p>
-                <p class="project-description"></p>
-            </div>
-        </div>
+                <!-- Nav Card 2 -->
+                <div class="nav-card" data-target="card-dave">
+                    <img src="Pictures/Dave.jpeg" alt="John Dave Bernandino" class="nav-image">
+                    <div class="nav-info">
+                        <p class="nav-title">John Dave Bernandino</p>
+                        <p class="nav-category">Member</p>
+                    </div>
+                </div>
 
+                <!-- Nav Card 3 -->
+                <div class="nav-card" data-target="card-rheiven">
+                    <img src="https://placehold.co/100x100/a0c4ff/ffffff?text=R" alt="Rheiven Irah Abarquez" class="nav-image">
+                    <div class="nav-info">
+                        <p class="nav-title">Rheiven Irah Abarquez</p>
+                        <p class="nav-category">Member</p>
+                    </div>
+                </div>
 
-        <div class="portfolio-card">
-            <img src="" alt="Rose Ann Bueno" class="portfolio-image">
-            <div class="portfolio-info">
-                <p class="project-title">Rose Ann Bueno</p>
-                <p class="project-description"></p>
-            </div>
+                <!-- Nav Card 4 -->
+                <div class="nav-card" data-target="card-rose">
+                    <img src="https://placehold.co/100x100/ffadad/ffffff?text=RA" alt="Rose Ann Bueno" class="nav-image">
+                    <div class="nav-info">
+                        <p class="nav-title">Rose Ann Bueno</p>
+                        <p class="nav-category">Member</p>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- ===== MAIN CONTENT AREA ===== -->
+            <main class="content-area">
+                <!-- Detailed Card 1 (Visible by default) -->
+                <div class="portfolio-card visible" id="card-gabriel">
+                    <img src="Pictures/Gab.jpg" alt="Gabriel Velasquez" class="portfolio-image">
+                    <div class="portfolio-info">
+                        <p class="project-title">Gabriel Velasquez</p>
+                        <p class="project-category">Team Leader</p>
+                        <p class="project-description">I am 18 years old, from Amadeo, Cavite. I'm passionate about technology, anime, and volleyball.</p>
+                    </div>
+                </div>
+
+                <!-- Detailed Card 2 -->
+                <div class="portfolio-card" id="card-dave">
+                    <img src="Pictures/Dave.jpeg" alt="John Dave Bernandino" class="portfolio-image">
+                    <div class="portfolio-info">
+                        <p class="project-title">John Dave Bernandino</p>
+                        <p class="project-category">Member</p>
+                        <p class="project-description">.</p>
+                    </div>
+                </div>
+
+                <!-- Detailed Card 3 -->
+                <div class="portfolio-card" id="card-rheiven">
+                    <img src="https://placehold.co/600x400/a0c4ff/ffffff?text=Rheiven" alt="Rheiven Irah Abarquez" class="portfolio-image">
+                    <div class="portfolio-info">
+                        <p class="project-title">Rheiven Irah Abarquez</p>
+                        <p class="project-category">Member</p>
+                        <p class="project-description">.</p>
+                    </div>
+                </div>
+
+                <!-- Detailed Card 4 -->
+                <div class="portfolio-card" id="card-rose">
+                    <img src="https://placehold.co/600x400/ffadad/ffffff?text=Rose Ann" alt="Rose Ann Bueno" class="portfolio-image">
+                    <div class="portfolio-info">
+                        <p class="project-title">Rose Ann Bueno</p>
+                        <p class="project-category">Member</p>
+                        <p class="project-description">.</p>
+                    </div>
+                </div>
+            </main>
         </div>
     </div>
-</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
