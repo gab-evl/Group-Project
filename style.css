@@ -87,7 +87,8 @@ body {
     width: 60px;
     height: 60px;
     border-radius: 50%;
-    object-fit: cover;
+    object-fit: contain; 
+    background-color: #f0f2f5; 
     margin-right: 15px;
     border: 2px solid white;
     box-shadow: 0 2px 4px rgba(0,0,0,0.1);
@@ -111,7 +112,7 @@ body {
 .content-area {
     flex: 1; /* Takes up the remaining space */
     position: relative;
-    min-height: 500px; /* Give it some height */
+    min-height: 500px; 
 }
 
 /* --- Detailed Portfolio Card in Content Area --- */
@@ -121,13 +122,12 @@ body {
     overflow: hidden;
     box-shadow: var(--card-shadow);
     
-    /* Animation setup */
-    display: none; /* Hidden by default */
+    display: none; 
     animation: fadeIn 0.5s ease-in-out;
 }
 
 .portfolio-card.visible {
-    display: block; /* Shown with JavaScript */
+    display: block; 
 }
 
 @keyframes fadeIn {
@@ -143,8 +143,10 @@ body {
 
 .portfolio-image {
     width: 100%;
-    height: 350px;
-    object-fit: cover;
+    height: auto;
+    aspect-ratio: 16 / 9; /* <-- The change is here! */
+    object-fit: contain; 
+    background-color: #f8f9fa; 
     display: block;
 }
 
